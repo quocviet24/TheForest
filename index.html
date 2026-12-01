@@ -104,7 +104,7 @@
 
     // Stable payload fingerprint also versions the loader and distinguishes gzip/Brotli variants.
     // No timestamps, storage deletion or per-visit cache invalidation.
-    const BUILD_VERSION = "2703aee102b46b8e7e2a629a48f6e663.data.unityweb|e6c020caa730c87b2b1f4c7cf5909631.wasm.unityweb|0c962eef51eeee676d07b91aff8eb69b.framework.js.unityweb|Brotli";
+    const BUILD_VERSION = "ed1f239ec54c21a91740d1ae4b72e3c3.data.unityweb|fd4891b90d41d9752a1150f752e83175.wasm.unityweb|0c962eef51eeee676d07b91aff8eb69b.framework.js.unityweb|Brotli";
     function buildUrl(path) { return "Build/" + path + "?v=" + encodeURIComponent(BUILD_VERSION); }
     function showError(err) {
       if (failed) return;
@@ -180,9 +180,9 @@
     // 5. Khởi tạo Unity WebGL
     function startUnity() {
       createUnityInstance(canvas, {
-        dataUrl: buildUrl("2703aee102b46b8e7e2a629a48f6e663.data.unityweb"),
+        dataUrl: buildUrl("ed1f239ec54c21a91740d1ae4b72e3c3.data.unityweb"),
         frameworkUrl: buildUrl("0c962eef51eeee676d07b91aff8eb69b.framework.js.unityweb"),
-        codeUrl: buildUrl("e6c020caa730c87b2b1f4c7cf5909631.wasm.unityweb"),
+        codeUrl: buildUrl("fd4891b90d41d9752a1150f752e83175.wasm.unityweb"),
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "ADayInForest",
